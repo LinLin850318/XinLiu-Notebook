@@ -1,0 +1,2313 @@
+{
+ "_note": "chinese-poetry 语料清单（MIT）。运行时按分片拉取并缓存，整库体积见 totalBytes，不可全量下载。verified=false 的分片表示结构未经实测验证，UI 应如实提示而非显示空列表。",
+ "source": "chinese-poetry/chinese-poetry@master",
+ "license": "MIT",
+ "fileCount": 364,
+ "totalBytes": 150159124,
+ "collections": [
+  {
+   "key": "元曲",
+   "displayName": "元曲",
+   "domain": "DRAMA",
+   "fileCount": 1,
+   "totalBytes": 4188599,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "yuanqu.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%83%E6%9B%B2/yuanqu.json",
+     "bytes": 4188599,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "全唐诗",
+   "displayName": "全唐诗",
+   "domain": "POETRY",
+   "fileCount": 316,
+   "totalBytes": 135064292,
+   "verifiedCount": 2,
+   "files": [
+    {
+     "name": "poet.song.0.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.0.json",
+     "bytes": 401742,
+     "verified": true
+    },
+    {
+     "name": "poet.song.1000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.1000.json",
+     "bytes": 374027,
+     "verified": false
+    },
+    {
+     "name": "poet.song.10000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.10000.json",
+     "bytes": 441699,
+     "verified": false
+    },
+    {
+     "name": "poet.song.100000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.100000.json",
+     "bytes": 448408,
+     "verified": false
+    },
+    {
+     "name": "poet.song.101000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.101000.json",
+     "bytes": 442406,
+     "verified": false
+    },
+    {
+     "name": "poet.song.102000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.102000.json",
+     "bytes": 423142,
+     "verified": false
+    },
+    {
+     "name": "poet.song.103000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.103000.json",
+     "bytes": 395747,
+     "verified": false
+    },
+    {
+     "name": "poet.song.104000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.104000.json",
+     "bytes": 439719,
+     "verified": false
+    },
+    {
+     "name": "poet.song.105000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.105000.json",
+     "bytes": 494361,
+     "verified": false
+    },
+    {
+     "name": "poet.song.106000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.106000.json",
+     "bytes": 347584,
+     "verified": false
+    },
+    {
+     "name": "poet.song.107000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.107000.json",
+     "bytes": 424814,
+     "verified": false
+    },
+    {
+     "name": "poet.song.108000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.108000.json",
+     "bytes": 473825,
+     "verified": false
+    },
+    {
+     "name": "poet.song.109000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.109000.json",
+     "bytes": 442484,
+     "verified": false
+    },
+    {
+     "name": "poet.song.11000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.11000.json",
+     "bytes": 413215,
+     "verified": false
+    },
+    {
+     "name": "poet.song.110000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.110000.json",
+     "bytes": 380602,
+     "verified": false
+    },
+    {
+     "name": "poet.song.111000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.111000.json",
+     "bytes": 447279,
+     "verified": false
+    },
+    {
+     "name": "poet.song.112000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.112000.json",
+     "bytes": 476449,
+     "verified": false
+    },
+    {
+     "name": "poet.song.113000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.113000.json",
+     "bytes": 467835,
+     "verified": false
+    },
+    {
+     "name": "poet.song.114000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.114000.json",
+     "bytes": 392943,
+     "verified": false
+    },
+    {
+     "name": "poet.song.115000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.115000.json",
+     "bytes": 420903,
+     "verified": false
+    },
+    {
+     "name": "poet.song.116000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.116000.json",
+     "bytes": 437869,
+     "verified": false
+    },
+    {
+     "name": "poet.song.117000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.117000.json",
+     "bytes": 418937,
+     "verified": false
+    },
+    {
+     "name": "poet.song.118000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.118000.json",
+     "bytes": 435461,
+     "verified": false
+    },
+    {
+     "name": "poet.song.119000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.119000.json",
+     "bytes": 410601,
+     "verified": false
+    },
+    {
+     "name": "poet.song.12000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.12000.json",
+     "bytes": 404889,
+     "verified": false
+    },
+    {
+     "name": "poet.song.120000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.120000.json",
+     "bytes": 435108,
+     "verified": false
+    },
+    {
+     "name": "poet.song.121000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.121000.json",
+     "bytes": 332044,
+     "verified": false
+    },
+    {
+     "name": "poet.song.122000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.122000.json",
+     "bytes": 420129,
+     "verified": false
+    },
+    {
+     "name": "poet.song.123000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.123000.json",
+     "bytes": 389086,
+     "verified": false
+    },
+    {
+     "name": "poet.song.124000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.124000.json",
+     "bytes": 414744,
+     "verified": false
+    },
+    {
+     "name": "poet.song.125000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.125000.json",
+     "bytes": 515572,
+     "verified": false
+    },
+    {
+     "name": "poet.song.126000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.126000.json",
+     "bytes": 423278,
+     "verified": false
+    },
+    {
+     "name": "poet.song.127000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.127000.json",
+     "bytes": 407156,
+     "verified": false
+    },
+    {
+     "name": "poet.song.128000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.128000.json",
+     "bytes": 460722,
+     "verified": false
+    },
+    {
+     "name": "poet.song.129000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.129000.json",
+     "bytes": 423429,
+     "verified": false
+    },
+    {
+     "name": "poet.song.13000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.13000.json",
+     "bytes": 474558,
+     "verified": false
+    },
+    {
+     "name": "poet.song.130000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.130000.json",
+     "bytes": 421216,
+     "verified": false
+    },
+    {
+     "name": "poet.song.131000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.131000.json",
+     "bytes": 410051,
+     "verified": false
+    },
+    {
+     "name": "poet.song.132000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.132000.json",
+     "bytes": 404549,
+     "verified": false
+    },
+    {
+     "name": "poet.song.133000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.133000.json",
+     "bytes": 403901,
+     "verified": false
+    },
+    {
+     "name": "poet.song.134000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.134000.json",
+     "bytes": 398005,
+     "verified": false
+    },
+    {
+     "name": "poet.song.135000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.135000.json",
+     "bytes": 388286,
+     "verified": false
+    },
+    {
+     "name": "poet.song.136000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.136000.json",
+     "bytes": 388865,
+     "verified": false
+    },
+    {
+     "name": "poet.song.137000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.137000.json",
+     "bytes": 433780,
+     "verified": false
+    },
+    {
+     "name": "poet.song.138000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.138000.json",
+     "bytes": 387513,
+     "verified": false
+    },
+    {
+     "name": "poet.song.139000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.139000.json",
+     "bytes": 381409,
+     "verified": false
+    },
+    {
+     "name": "poet.song.14000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.14000.json",
+     "bytes": 484216,
+     "verified": false
+    },
+    {
+     "name": "poet.song.140000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.140000.json",
+     "bytes": 395298,
+     "verified": false
+    },
+    {
+     "name": "poet.song.141000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.141000.json",
+     "bytes": 390871,
+     "verified": false
+    },
+    {
+     "name": "poet.song.142000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.142000.json",
+     "bytes": 398399,
+     "verified": false
+    },
+    {
+     "name": "poet.song.143000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.143000.json",
+     "bytes": 426070,
+     "verified": false
+    },
+    {
+     "name": "poet.song.144000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.144000.json",
+     "bytes": 446583,
+     "verified": false
+    },
+    {
+     "name": "poet.song.145000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.145000.json",
+     "bytes": 403977,
+     "verified": false
+    },
+    {
+     "name": "poet.song.146000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.146000.json",
+     "bytes": 449159,
+     "verified": false
+    },
+    {
+     "name": "poet.song.147000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.147000.json",
+     "bytes": 408251,
+     "verified": false
+    },
+    {
+     "name": "poet.song.148000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.148000.json",
+     "bytes": 392935,
+     "verified": false
+    },
+    {
+     "name": "poet.song.149000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.149000.json",
+     "bytes": 416822,
+     "verified": false
+    },
+    {
+     "name": "poet.song.15000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.15000.json",
+     "bytes": 522206,
+     "verified": false
+    },
+    {
+     "name": "poet.song.150000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.150000.json",
+     "bytes": 522943,
+     "verified": false
+    },
+    {
+     "name": "poet.song.151000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.151000.json",
+     "bytes": 419190,
+     "verified": false
+    },
+    {
+     "name": "poet.song.152000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.152000.json",
+     "bytes": 419052,
+     "verified": false
+    },
+    {
+     "name": "poet.song.153000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.153000.json",
+     "bytes": 375582,
+     "verified": false
+    },
+    {
+     "name": "poet.song.154000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.154000.json",
+     "bytes": 400796,
+     "verified": false
+    },
+    {
+     "name": "poet.song.155000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.155000.json",
+     "bytes": 488921,
+     "verified": false
+    },
+    {
+     "name": "poet.song.156000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.156000.json",
+     "bytes": 452565,
+     "verified": false
+    },
+    {
+     "name": "poet.song.157000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.157000.json",
+     "bytes": 441246,
+     "verified": false
+    },
+    {
+     "name": "poet.song.158000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.158000.json",
+     "bytes": 540157,
+     "verified": false
+    },
+    {
+     "name": "poet.song.159000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.159000.json",
+     "bytes": 404374,
+     "verified": false
+    },
+    {
+     "name": "poet.song.16000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.16000.json",
+     "bytes": 458584,
+     "verified": false
+    },
+    {
+     "name": "poet.song.160000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.160000.json",
+     "bytes": 439768,
+     "verified": false
+    },
+    {
+     "name": "poet.song.161000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.161000.json",
+     "bytes": 426491,
+     "verified": false
+    },
+    {
+     "name": "poet.song.162000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.162000.json",
+     "bytes": 412401,
+     "verified": false
+    },
+    {
+     "name": "poet.song.163000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.163000.json",
+     "bytes": 460414,
+     "verified": false
+    },
+    {
+     "name": "poet.song.164000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.164000.json",
+     "bytes": 493886,
+     "verified": false
+    },
+    {
+     "name": "poet.song.165000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.165000.json",
+     "bytes": 414349,
+     "verified": false
+    },
+    {
+     "name": "poet.song.166000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.166000.json",
+     "bytes": 343249,
+     "verified": false
+    },
+    {
+     "name": "poet.song.167000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.167000.json",
+     "bytes": 381396,
+     "verified": false
+    },
+    {
+     "name": "poet.song.168000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.168000.json",
+     "bytes": 437972,
+     "verified": false
+    },
+    {
+     "name": "poet.song.169000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.169000.json",
+     "bytes": 419935,
+     "verified": false
+    },
+    {
+     "name": "poet.song.17000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.17000.json",
+     "bytes": 551103,
+     "verified": false
+    },
+    {
+     "name": "poet.song.170000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.170000.json",
+     "bytes": 429069,
+     "verified": false
+    },
+    {
+     "name": "poet.song.171000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.171000.json",
+     "bytes": 381183,
+     "verified": false
+    },
+    {
+     "name": "poet.song.172000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.172000.json",
+     "bytes": 439604,
+     "verified": false
+    },
+    {
+     "name": "poet.song.173000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.173000.json",
+     "bytes": 466611,
+     "verified": false
+    },
+    {
+     "name": "poet.song.174000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.174000.json",
+     "bytes": 392003,
+     "verified": false
+    },
+    {
+     "name": "poet.song.175000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.175000.json",
+     "bytes": 391374,
+     "verified": false
+    },
+    {
+     "name": "poet.song.176000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.176000.json",
+     "bytes": 462018,
+     "verified": false
+    },
+    {
+     "name": "poet.song.177000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.177000.json",
+     "bytes": 379660,
+     "verified": false
+    },
+    {
+     "name": "poet.song.178000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.178000.json",
+     "bytes": 359107,
+     "verified": false
+    },
+    {
+     "name": "poet.song.179000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.179000.json",
+     "bytes": 442546,
+     "verified": false
+    },
+    {
+     "name": "poet.song.18000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.18000.json",
+     "bytes": 521765,
+     "verified": false
+    },
+    {
+     "name": "poet.song.180000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.180000.json",
+     "bytes": 450105,
+     "verified": false
+    },
+    {
+     "name": "poet.song.181000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.181000.json",
+     "bytes": 361865,
+     "verified": false
+    },
+    {
+     "name": "poet.song.182000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.182000.json",
+     "bytes": 470813,
+     "verified": false
+    },
+    {
+     "name": "poet.song.183000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.183000.json",
+     "bytes": 427581,
+     "verified": false
+    },
+    {
+     "name": "poet.song.184000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.184000.json",
+     "bytes": 421422,
+     "verified": false
+    },
+    {
+     "name": "poet.song.185000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.185000.json",
+     "bytes": 348717,
+     "verified": false
+    },
+    {
+     "name": "poet.song.186000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.186000.json",
+     "bytes": 381934,
+     "verified": false
+    },
+    {
+     "name": "poet.song.187000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.187000.json",
+     "bytes": 406192,
+     "verified": false
+    },
+    {
+     "name": "poet.song.188000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.188000.json",
+     "bytes": 404078,
+     "verified": false
+    },
+    {
+     "name": "poet.song.189000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.189000.json",
+     "bytes": 446487,
+     "verified": false
+    },
+    {
+     "name": "poet.song.19000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.19000.json",
+     "bytes": 406987,
+     "verified": false
+    },
+    {
+     "name": "poet.song.190000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.190000.json",
+     "bytes": 445329,
+     "verified": false
+    },
+    {
+     "name": "poet.song.191000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.191000.json",
+     "bytes": 417644,
+     "verified": false
+    },
+    {
+     "name": "poet.song.192000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.192000.json",
+     "bytes": 363933,
+     "verified": false
+    },
+    {
+     "name": "poet.song.193000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.193000.json",
+     "bytes": 496556,
+     "verified": false
+    },
+    {
+     "name": "poet.song.194000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.194000.json",
+     "bytes": 562526,
+     "verified": false
+    },
+    {
+     "name": "poet.song.195000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.195000.json",
+     "bytes": 462117,
+     "verified": false
+    },
+    {
+     "name": "poet.song.196000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.196000.json",
+     "bytes": 357181,
+     "verified": false
+    },
+    {
+     "name": "poet.song.197000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.197000.json",
+     "bytes": 408271,
+     "verified": false
+    },
+    {
+     "name": "poet.song.198000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.198000.json",
+     "bytes": 390248,
+     "verified": false
+    },
+    {
+     "name": "poet.song.199000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.199000.json",
+     "bytes": 368429,
+     "verified": false
+    },
+    {
+     "name": "poet.song.2000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.2000.json",
+     "bytes": 436940,
+     "verified": false
+    },
+    {
+     "name": "poet.song.20000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.20000.json",
+     "bytes": 436746,
+     "verified": false
+    },
+    {
+     "name": "poet.song.200000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.200000.json",
+     "bytes": 390552,
+     "verified": false
+    },
+    {
+     "name": "poet.song.201000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.201000.json",
+     "bytes": 375871,
+     "verified": false
+    },
+    {
+     "name": "poet.song.202000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.202000.json",
+     "bytes": 368406,
+     "verified": false
+    },
+    {
+     "name": "poet.song.203000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.203000.json",
+     "bytes": 383522,
+     "verified": false
+    },
+    {
+     "name": "poet.song.204000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.204000.json",
+     "bytes": 395756,
+     "verified": false
+    },
+    {
+     "name": "poet.song.205000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.205000.json",
+     "bytes": 441954,
+     "verified": false
+    },
+    {
+     "name": "poet.song.206000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.206000.json",
+     "bytes": 367465,
+     "verified": false
+    },
+    {
+     "name": "poet.song.207000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.207000.json",
+     "bytes": 418551,
+     "verified": false
+    },
+    {
+     "name": "poet.song.208000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.208000.json",
+     "bytes": 416337,
+     "verified": false
+    },
+    {
+     "name": "poet.song.209000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.209000.json",
+     "bytes": 435174,
+     "verified": false
+    },
+    {
+     "name": "poet.song.21000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.21000.json",
+     "bytes": 377382,
+     "verified": false
+    },
+    {
+     "name": "poet.song.210000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.210000.json",
+     "bytes": 364745,
+     "verified": false
+    },
+    {
+     "name": "poet.song.211000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.211000.json",
+     "bytes": 330213,
+     "verified": false
+    },
+    {
+     "name": "poet.song.212000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.212000.json",
+     "bytes": 463817,
+     "verified": false
+    },
+    {
+     "name": "poet.song.213000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.213000.json",
+     "bytes": 415897,
+     "verified": false
+    },
+    {
+     "name": "poet.song.214000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.214000.json",
+     "bytes": 444015,
+     "verified": false
+    },
+    {
+     "name": "poet.song.215000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.215000.json",
+     "bytes": 383116,
+     "verified": false
+    },
+    {
+     "name": "poet.song.216000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.216000.json",
+     "bytes": 376305,
+     "verified": false
+    },
+    {
+     "name": "poet.song.217000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.217000.json",
+     "bytes": 373673,
+     "verified": false
+    },
+    {
+     "name": "poet.song.218000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.218000.json",
+     "bytes": 460175,
+     "verified": false
+    },
+    {
+     "name": "poet.song.219000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.219000.json",
+     "bytes": 415533,
+     "verified": false
+    },
+    {
+     "name": "poet.song.22000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.22000.json",
+     "bytes": 420277,
+     "verified": false
+    },
+    {
+     "name": "poet.song.220000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.220000.json",
+     "bytes": 385667,
+     "verified": false
+    },
+    {
+     "name": "poet.song.221000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.221000.json",
+     "bytes": 372374,
+     "verified": false
+    },
+    {
+     "name": "poet.song.222000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.222000.json",
+     "bytes": 322808,
+     "verified": false
+    },
+    {
+     "name": "poet.song.223000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.223000.json",
+     "bytes": 491398,
+     "verified": false
+    },
+    {
+     "name": "poet.song.224000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.224000.json",
+     "bytes": 432440,
+     "verified": false
+    },
+    {
+     "name": "poet.song.225000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.225000.json",
+     "bytes": 352169,
+     "verified": false
+    },
+    {
+     "name": "poet.song.226000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.226000.json",
+     "bytes": 369482,
+     "verified": false
+    },
+    {
+     "name": "poet.song.227000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.227000.json",
+     "bytes": 422360,
+     "verified": false
+    },
+    {
+     "name": "poet.song.228000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.228000.json",
+     "bytes": 394275,
+     "verified": false
+    },
+    {
+     "name": "poet.song.229000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.229000.json",
+     "bytes": 400844,
+     "verified": false
+    },
+    {
+     "name": "poet.song.23000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.23000.json",
+     "bytes": 418074,
+     "verified": false
+    },
+    {
+     "name": "poet.song.230000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.230000.json",
+     "bytes": 422044,
+     "verified": false
+    },
+    {
+     "name": "poet.song.231000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.231000.json",
+     "bytes": 481616,
+     "verified": false
+    },
+    {
+     "name": "poet.song.232000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.232000.json",
+     "bytes": 472596,
+     "verified": false
+    },
+    {
+     "name": "poet.song.233000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.233000.json",
+     "bytes": 462948,
+     "verified": false
+    },
+    {
+     "name": "poet.song.234000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.234000.json",
+     "bytes": 405938,
+     "verified": false
+    },
+    {
+     "name": "poet.song.235000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.235000.json",
+     "bytes": 447617,
+     "verified": false
+    },
+    {
+     "name": "poet.song.236000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.236000.json",
+     "bytes": 453047,
+     "verified": false
+    },
+    {
+     "name": "poet.song.237000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.237000.json",
+     "bytes": 463909,
+     "verified": false
+    },
+    {
+     "name": "poet.song.238000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.238000.json",
+     "bytes": 359410,
+     "verified": false
+    },
+    {
+     "name": "poet.song.239000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.239000.json",
+     "bytes": 396108,
+     "verified": false
+    },
+    {
+     "name": "poet.song.24000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.24000.json",
+     "bytes": 472187,
+     "verified": false
+    },
+    {
+     "name": "poet.song.240000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.240000.json",
+     "bytes": 362755,
+     "verified": false
+    },
+    {
+     "name": "poet.song.241000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.241000.json",
+     "bytes": 417842,
+     "verified": false
+    },
+    {
+     "name": "poet.song.242000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.242000.json",
+     "bytes": 400794,
+     "verified": false
+    },
+    {
+     "name": "poet.song.243000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.243000.json",
+     "bytes": 420271,
+     "verified": false
+    },
+    {
+     "name": "poet.song.244000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.244000.json",
+     "bytes": 373327,
+     "verified": false
+    },
+    {
+     "name": "poet.song.245000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.245000.json",
+     "bytes": 477302,
+     "verified": false
+    },
+    {
+     "name": "poet.song.246000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.246000.json",
+     "bytes": 398040,
+     "verified": false
+    },
+    {
+     "name": "poet.song.247000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.247000.json",
+     "bytes": 463140,
+     "verified": false
+    },
+    {
+     "name": "poet.song.248000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.248000.json",
+     "bytes": 393634,
+     "verified": false
+    },
+    {
+     "name": "poet.song.249000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.249000.json",
+     "bytes": 427589,
+     "verified": false
+    },
+    {
+     "name": "poet.song.25000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.25000.json",
+     "bytes": 407053,
+     "verified": false
+    },
+    {
+     "name": "poet.song.250000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.250000.json",
+     "bytes": 403982,
+     "verified": false
+    },
+    {
+     "name": "poet.song.251000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.251000.json",
+     "bytes": 346362,
+     "verified": false
+    },
+    {
+     "name": "poet.song.252000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.252000.json",
+     "bytes": 349500,
+     "verified": false
+    },
+    {
+     "name": "poet.song.253000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.253000.json",
+     "bytes": 381333,
+     "verified": false
+    },
+    {
+     "name": "poet.song.254000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.254000.json",
+     "bytes": 91729,
+     "verified": false
+    },
+    {
+     "name": "poet.song.26000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.26000.json",
+     "bytes": 483530,
+     "verified": false
+    },
+    {
+     "name": "poet.song.27000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.27000.json",
+     "bytes": 530989,
+     "verified": false
+    },
+    {
+     "name": "poet.song.28000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.28000.json",
+     "bytes": 386642,
+     "verified": false
+    },
+    {
+     "name": "poet.song.29000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.29000.json",
+     "bytes": 441585,
+     "verified": false
+    },
+    {
+     "name": "poet.song.3000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.3000.json",
+     "bytes": 471171,
+     "verified": false
+    },
+    {
+     "name": "poet.song.30000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.30000.json",
+     "bytes": 460026,
+     "verified": false
+    },
+    {
+     "name": "poet.song.31000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.31000.json",
+     "bytes": 510549,
+     "verified": false
+    },
+    {
+     "name": "poet.song.32000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.32000.json",
+     "bytes": 361423,
+     "verified": false
+    },
+    {
+     "name": "poet.song.33000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.33000.json",
+     "bytes": 468037,
+     "verified": false
+    },
+    {
+     "name": "poet.song.34000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.34000.json",
+     "bytes": 499518,
+     "verified": false
+    },
+    {
+     "name": "poet.song.35000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.35000.json",
+     "bytes": 425518,
+     "verified": false
+    },
+    {
+     "name": "poet.song.36000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.36000.json",
+     "bytes": 428908,
+     "verified": false
+    },
+    {
+     "name": "poet.song.37000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.37000.json",
+     "bytes": 557969,
+     "verified": false
+    },
+    {
+     "name": "poet.song.38000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.38000.json",
+     "bytes": 449567,
+     "verified": false
+    },
+    {
+     "name": "poet.song.39000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.39000.json",
+     "bytes": 468982,
+     "verified": false
+    },
+    {
+     "name": "poet.song.4000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.4000.json",
+     "bytes": 382927,
+     "verified": false
+    },
+    {
+     "name": "poet.song.40000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.40000.json",
+     "bytes": 464259,
+     "verified": false
+    },
+    {
+     "name": "poet.song.41000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.41000.json",
+     "bytes": 402926,
+     "verified": false
+    },
+    {
+     "name": "poet.song.42000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.42000.json",
+     "bytes": 644212,
+     "verified": false
+    },
+    {
+     "name": "poet.song.43000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.43000.json",
+     "bytes": 389819,
+     "verified": false
+    },
+    {
+     "name": "poet.song.44000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.44000.json",
+     "bytes": 504256,
+     "verified": false
+    },
+    {
+     "name": "poet.song.45000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.45000.json",
+     "bytes": 527101,
+     "verified": false
+    },
+    {
+     "name": "poet.song.46000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.46000.json",
+     "bytes": 456423,
+     "verified": false
+    },
+    {
+     "name": "poet.song.47000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.47000.json",
+     "bytes": 452637,
+     "verified": false
+    },
+    {
+     "name": "poet.song.48000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.48000.json",
+     "bytes": 483033,
+     "verified": false
+    },
+    {
+     "name": "poet.song.49000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.49000.json",
+     "bytes": 479570,
+     "verified": false
+    },
+    {
+     "name": "poet.song.5000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.5000.json",
+     "bytes": 381690,
+     "verified": false
+    },
+    {
+     "name": "poet.song.50000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.50000.json",
+     "bytes": 459428,
+     "verified": false
+    },
+    {
+     "name": "poet.song.51000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.51000.json",
+     "bytes": 432587,
+     "verified": false
+    },
+    {
+     "name": "poet.song.52000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.52000.json",
+     "bytes": 431643,
+     "verified": false
+    },
+    {
+     "name": "poet.song.53000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.53000.json",
+     "bytes": 467677,
+     "verified": false
+    },
+    {
+     "name": "poet.song.54000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.54000.json",
+     "bytes": 421827,
+     "verified": false
+    },
+    {
+     "name": "poet.song.55000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.55000.json",
+     "bytes": 436320,
+     "verified": false
+    },
+    {
+     "name": "poet.song.56000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.56000.json",
+     "bytes": 474993,
+     "verified": false
+    },
+    {
+     "name": "poet.song.57000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.57000.json",
+     "bytes": 485960,
+     "verified": false
+    },
+    {
+     "name": "poet.song.58000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.58000.json",
+     "bytes": 463338,
+     "verified": false
+    },
+    {
+     "name": "poet.song.59000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.59000.json",
+     "bytes": 495958,
+     "verified": false
+    },
+    {
+     "name": "poet.song.6000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.6000.json",
+     "bytes": 373968,
+     "verified": false
+    },
+    {
+     "name": "poet.song.60000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.60000.json",
+     "bytes": 456769,
+     "verified": false
+    },
+    {
+     "name": "poet.song.61000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.61000.json",
+     "bytes": 483632,
+     "verified": false
+    },
+    {
+     "name": "poet.song.62000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.62000.json",
+     "bytes": 408107,
+     "verified": false
+    },
+    {
+     "name": "poet.song.63000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.63000.json",
+     "bytes": 519191,
+     "verified": false
+    },
+    {
+     "name": "poet.song.64000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.64000.json",
+     "bytes": 492387,
+     "verified": false
+    },
+    {
+     "name": "poet.song.65000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.65000.json",
+     "bytes": 353435,
+     "verified": false
+    },
+    {
+     "name": "poet.song.66000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.66000.json",
+     "bytes": 442757,
+     "verified": false
+    },
+    {
+     "name": "poet.song.67000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.67000.json",
+     "bytes": 486903,
+     "verified": false
+    },
+    {
+     "name": "poet.song.68000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.68000.json",
+     "bytes": 406509,
+     "verified": false
+    },
+    {
+     "name": "poet.song.69000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.69000.json",
+     "bytes": 439113,
+     "verified": false
+    },
+    {
+     "name": "poet.song.7000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.7000.json",
+     "bytes": 388015,
+     "verified": false
+    },
+    {
+     "name": "poet.song.70000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.70000.json",
+     "bytes": 445350,
+     "verified": false
+    },
+    {
+     "name": "poet.song.71000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.71000.json",
+     "bytes": 409378,
+     "verified": false
+    },
+    {
+     "name": "poet.song.72000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.72000.json",
+     "bytes": 425676,
+     "verified": false
+    },
+    {
+     "name": "poet.song.73000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.73000.json",
+     "bytes": 387108,
+     "verified": false
+    },
+    {
+     "name": "poet.song.74000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.74000.json",
+     "bytes": 433189,
+     "verified": false
+    },
+    {
+     "name": "poet.song.75000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.75000.json",
+     "bytes": 570442,
+     "verified": false
+    },
+    {
+     "name": "poet.song.76000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.76000.json",
+     "bytes": 377616,
+     "verified": false
+    },
+    {
+     "name": "poet.song.77000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.77000.json",
+     "bytes": 515522,
+     "verified": false
+    },
+    {
+     "name": "poet.song.78000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.78000.json",
+     "bytes": 455186,
+     "verified": false
+    },
+    {
+     "name": "poet.song.79000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.79000.json",
+     "bytes": 456476,
+     "verified": false
+    },
+    {
+     "name": "poet.song.8000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.8000.json",
+     "bytes": 413350,
+     "verified": false
+    },
+    {
+     "name": "poet.song.80000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.80000.json",
+     "bytes": 433865,
+     "verified": false
+    },
+    {
+     "name": "poet.song.81000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.81000.json",
+     "bytes": 375998,
+     "verified": false
+    },
+    {
+     "name": "poet.song.82000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.82000.json",
+     "bytes": 544112,
+     "verified": false
+    },
+    {
+     "name": "poet.song.83000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.83000.json",
+     "bytes": 421365,
+     "verified": false
+    },
+    {
+     "name": "poet.song.84000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.84000.json",
+     "bytes": 463091,
+     "verified": false
+    },
+    {
+     "name": "poet.song.85000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.85000.json",
+     "bytes": 396290,
+     "verified": false
+    },
+    {
+     "name": "poet.song.86000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.86000.json",
+     "bytes": 383044,
+     "verified": false
+    },
+    {
+     "name": "poet.song.87000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.87000.json",
+     "bytes": 481960,
+     "verified": false
+    },
+    {
+     "name": "poet.song.88000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.88000.json",
+     "bytes": 462056,
+     "verified": false
+    },
+    {
+     "name": "poet.song.89000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.89000.json",
+     "bytes": 509403,
+     "verified": false
+    },
+    {
+     "name": "poet.song.9000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.9000.json",
+     "bytes": 368599,
+     "verified": false
+    },
+    {
+     "name": "poet.song.90000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.90000.json",
+     "bytes": 478781,
+     "verified": false
+    },
+    {
+     "name": "poet.song.91000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.91000.json",
+     "bytes": 396672,
+     "verified": false
+    },
+    {
+     "name": "poet.song.92000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.92000.json",
+     "bytes": 474073,
+     "verified": false
+    },
+    {
+     "name": "poet.song.93000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.93000.json",
+     "bytes": 425500,
+     "verified": false
+    },
+    {
+     "name": "poet.song.94000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.94000.json",
+     "bytes": 391585,
+     "verified": false
+    },
+    {
+     "name": "poet.song.95000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.95000.json",
+     "bytes": 434807,
+     "verified": false
+    },
+    {
+     "name": "poet.song.96000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.96000.json",
+     "bytes": 503340,
+     "verified": false
+    },
+    {
+     "name": "poet.song.97000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.97000.json",
+     "bytes": 437002,
+     "verified": false
+    },
+    {
+     "name": "poet.song.98000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.98000.json",
+     "bytes": 470774,
+     "verified": false
+    },
+    {
+     "name": "poet.song.99000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.99000.json",
+     "bytes": 370450,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.0.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.0.json",
+     "bytes": 408405,
+     "verified": true
+    },
+    {
+     "name": "poet.tang.1000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.1000.json",
+     "bytes": 477519,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.10000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.10000.json",
+     "bytes": 613029,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.11000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json",
+     "bytes": 445111,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.12000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json",
+     "bytes": 440019,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.13000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json",
+     "bytes": 420898,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.14000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.14000.json",
+     "bytes": 409199,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.15000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.15000.json",
+     "bytes": 422310,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.16000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.16000.json",
+     "bytes": 380057,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.17000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.17000.json",
+     "bytes": 485658,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.18000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json",
+     "bytes": 537556,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.19000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.19000.json",
+     "bytes": 431381,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.2000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.2000.json",
+     "bytes": 417948,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.20000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.20000.json",
+     "bytes": 477671,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.21000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.21000.json",
+     "bytes": 572847,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.22000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.22000.json",
+     "bytes": 557450,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.23000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.23000.json",
+     "bytes": 444324,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.24000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.24000.json",
+     "bytes": 462622,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.25000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.25000.json",
+     "bytes": 410976,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.26000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.26000.json",
+     "bytes": 392620,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.27000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.27000.json",
+     "bytes": 373469,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.28000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.28000.json",
+     "bytes": 402527,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.29000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.29000.json",
+     "bytes": 432343,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.3000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.3000.json",
+     "bytes": 453811,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.30000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.30000.json",
+     "bytes": 394062,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.31000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.31000.json",
+     "bytes": 406846,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.32000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.32000.json",
+     "bytes": 417563,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.33000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.33000.json",
+     "bytes": 438157,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.34000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.34000.json",
+     "bytes": 416020,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.35000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json",
+     "bytes": 381490,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.36000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.36000.json",
+     "bytes": 393811,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.37000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.37000.json",
+     "bytes": 376582,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.38000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.38000.json",
+     "bytes": 400487,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.39000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.39000.json",
+     "bytes": 404803,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.4000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.4000.json",
+     "bytes": 488655,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.40000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.40000.json",
+     "bytes": 361783,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.41000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.41000.json",
+     "bytes": 376339,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.42000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.42000.json",
+     "bytes": 390623,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.43000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.43000.json",
+     "bytes": 430665,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.44000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.44000.json",
+     "bytes": 400949,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.45000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.45000.json",
+     "bytes": 439632,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.46000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.46000.json",
+     "bytes": 402034,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.47000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.47000.json",
+     "bytes": 389163,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.48000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.48000.json",
+     "bytes": 323882,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.49000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.49000.json",
+     "bytes": 402881,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.5000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.5000.json",
+     "bytes": 467225,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.50000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.50000.json",
+     "bytes": 609835,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.51000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.51000.json",
+     "bytes": 549433,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.52000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.52000.json",
+     "bytes": 561704,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.53000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.53000.json",
+     "bytes": 480142,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.54000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.54000.json",
+     "bytes": 467600,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.55000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.55000.json",
+     "bytes": 442729,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.56000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.56000.json",
+     "bytes": 470081,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.57000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.57000.json",
+     "bytes": 234965,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.6000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json",
+     "bytes": 470031,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.7000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.7000.json",
+     "bytes": 474558,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.8000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.8000.json",
+     "bytes": 574248,
+     "verified": false
+    },
+    {
+     "name": "poet.tang.9000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.9000.json",
+     "bytes": 476882,
+     "verified": false
+    },
+    {
+     "name": "唐诗三百首.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+     "bytes": 190787,
+     "verified": false
+    },
+    {
+     "name": "唐诗补录.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E8%A1%A5%E5%BD%95.json",
+     "bytes": 271,
+     "verified": false
+    },
+    {
+     "name": "表面结构字.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%85%A8%E5%94%90%E8%AF%97/%E8%A1%A8%E9%9D%A2%E7%BB%93%E6%9E%84%E5%AD%97.json",
+     "bytes": 162536,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "key": "四书五经",
+   "displayName": "四书五经",
+   "domain": "PROSE",
+   "fileCount": 3,
+   "totalBytes": 167401,
+   "verifiedCount": 3,
+   "files": [
+    {
+     "name": "daxue.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%9B%9B%E4%B9%A6%E4%BA%94%E7%BB%8F/daxue.json",
+     "bytes": 6767,
+     "verified": true
+    },
+    {
+     "name": "mengzi.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%9B%9B%E4%B9%A6%E4%BA%94%E7%BB%8F/mengzi.json",
+     "bytes": 146745,
+     "verified": true
+    },
+    {
+     "name": "zhongyong.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%9B%9B%E4%B9%A6%E4%BA%94%E7%BB%8F/zhongyong.json",
+     "bytes": 13889,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "宋词",
+   "displayName": "宋词",
+   "domain": "POETRY",
+   "fileCount": 24,
+   "totalBytes": 9012697,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "ci.song.0.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.0.json",
+     "bytes": 406936,
+     "verified": true
+    },
+    {
+     "name": "ci.song.1000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+     "bytes": 368986,
+     "verified": false
+    },
+    {
+     "name": "ci.song.10000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.10000.json",
+     "bytes": 401864,
+     "verified": false
+    },
+    {
+     "name": "ci.song.11000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.11000.json",
+     "bytes": 414634,
+     "verified": false
+    },
+    {
+     "name": "ci.song.12000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+     "bytes": 417329,
+     "verified": false
+    },
+    {
+     "name": "ci.song.13000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.13000.json",
+     "bytes": 435352,
+     "verified": false
+    },
+    {
+     "name": "ci.song.14000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.14000.json",
+     "bytes": 498986,
+     "verified": false
+    },
+    {
+     "name": "ci.song.15000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.15000.json",
+     "bytes": 502382,
+     "verified": false
+    },
+    {
+     "name": "ci.song.16000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.16000.json",
+     "bytes": 478885,
+     "verified": false
+    },
+    {
+     "name": "ci.song.17000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.17000.json",
+     "bytes": 472066,
+     "verified": false
+    },
+    {
+     "name": "ci.song.18000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.18000.json",
+     "bytes": 481281,
+     "verified": false
+    },
+    {
+     "name": "ci.song.19000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.19000.json",
+     "bytes": 341771,
+     "verified": false
+    },
+    {
+     "name": "ci.song.2000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.2000.json",
+     "bytes": 389037,
+     "verified": false
+    },
+    {
+     "name": "ci.song.20000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.20000.json",
+     "bytes": 434930,
+     "verified": false
+    },
+    {
+     "name": "ci.song.2019y.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.2019y.json",
+     "bytes": 2498,
+     "verified": false
+    },
+    {
+     "name": "ci.song.21000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.21000.json",
+     "bytes": 18904,
+     "verified": false
+    },
+    {
+     "name": "ci.song.3000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+     "bytes": 417829,
+     "verified": false
+    },
+    {
+     "name": "ci.song.4000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+     "bytes": 395848,
+     "verified": false
+    },
+    {
+     "name": "ci.song.5000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.5000.json",
+     "bytes": 388016,
+     "verified": false
+    },
+    {
+     "name": "ci.song.6000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+     "bytes": 390822,
+     "verified": false
+    },
+    {
+     "name": "ci.song.7000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.7000.json",
+     "bytes": 415095,
+     "verified": false
+    },
+    {
+     "name": "ci.song.8000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.8000.json",
+     "bytes": 390756,
+     "verified": false
+    },
+    {
+     "name": "ci.song.9000.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/ci.song.9000.json",
+     "bytes": 397207,
+     "verified": false
+    },
+    {
+     "name": "宋词三百首.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%AE%8B%E8%AF%8D/%E5%AE%8B%E8%AF%8D%E4%B8%89%E7%99%BE%E9%A6%96.json",
+     "bytes": 151283,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "key": "幽梦影",
+   "displayName": "幽梦影",
+   "domain": "PROSE",
+   "fileCount": 1,
+   "totalBytes": 97571,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "youmengying.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E5%B9%BD%E6%A2%A6%E5%BD%B1/youmengying.json",
+     "bytes": 97571,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "曹操诗集",
+   "displayName": "曹操诗集",
+   "domain": "POETRY",
+   "fileCount": 1,
+   "totalBytes": 16894,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "caocao.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E6%9B%B9%E6%93%8D%E8%AF%97%E9%9B%86/caocao.json",
+     "bytes": 16894,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "楚辞",
+   "displayName": "楚辞",
+   "domain": "POETRY",
+   "fileCount": 1,
+   "totalBytes": 141832,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "chuci.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E6%A5%9A%E8%BE%9E/chuci.json",
+     "bytes": 141832,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "水墨唐诗",
+   "displayName": "水墨唐诗",
+   "domain": "POETRY",
+   "fileCount": 1,
+   "totalBytes": 95878,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "shuimotangshi.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E6%B0%B4%E5%A2%A8%E5%94%90%E8%AF%97/shuimotangshi.json",
+     "bytes": 95878,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "纳兰性德",
+   "displayName": "纳兰词",
+   "domain": "POETRY",
+   "fileCount": 1,
+   "totalBytes": 79626,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "纳兰性德诗集.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7/%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7%E8%AF%97%E9%9B%86.json",
+     "bytes": 79626,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "蒙学",
+   "displayName": "蒙学",
+   "domain": "PROSE",
+   "fileCount": 13,
+   "totalBytes": 1062563,
+   "verifiedCount": 12,
+   "files": [
+    {
+     "name": "baijiaxing.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/baijiaxing.json",
+     "bytes": 22607,
+     "verified": true
+    },
+    {
+     "name": "dizigui.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/dizigui.json",
+     "bytes": 5378,
+     "verified": true
+    },
+    {
+     "name": "guwenguanzhi.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/guwenguanzhi.json",
+     "bytes": 475985,
+     "verified": true
+    },
+    {
+     "name": "qianjiashi.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/qianjiashi.json",
+     "bytes": 69087,
+     "verified": true
+    },
+    {
+     "name": "qianziwen.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/qianziwen.json",
+     "bytes": 11983,
+     "verified": true
+    },
+    {
+     "name": "sanzijing-new.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/sanzijing-new.json",
+     "bytes": 7430,
+     "verified": true
+    },
+    {
+     "name": "sanzijing-traditional.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/sanzijing-traditional.json",
+     "bytes": 5228,
+     "verified": false
+    },
+    {
+     "name": "shenglvqimeng.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/shenglvqimeng.json",
+     "bytes": 30154,
+     "verified": true
+    },
+    {
+     "name": "tangshisanbaishou.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/tangshisanbaishou.json",
+     "bytes": 148829,
+     "verified": true
+    },
+    {
+     "name": "wenzimengqiu.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/wenzimengqiu.json",
+     "bytes": 173350,
+     "verified": true
+    },
+    {
+     "name": "youxueqionglin.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/youxueqionglin.json",
+     "bytes": 70535,
+     "verified": true
+    },
+    {
+     "name": "zengguangxianwen.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/zengguangxianwen.json",
+     "bytes": 39622,
+     "verified": true
+    },
+    {
+     "name": "zhuzijiaxun.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%92%99%E5%AD%A6/zhuzijiaxun.json",
+     "bytes": 2375,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "论语",
+   "displayName": "论语",
+   "domain": "PROSE",
+   "fileCount": 1,
+   "totalBytes": 74799,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "lunyu.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%AE%BA%E8%AF%AD/lunyu.json",
+     "bytes": 74799,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "诗经",
+   "displayName": "诗经",
+   "domain": "POETRY",
+   "fileCount": 1,
+   "totalBytes": 156972,
+   "verifiedCount": 1,
+   "files": [
+    {
+     "name": "shijing.json",
+     "url": "https://cdn.jsdelivr.net/gh/chinese-poetry/chinese-poetry@master/%E8%AF%97%E7%BB%8F/shijing.json",
+     "bytes": 156972,
+     "verified": true
+    }
+   ]
+  }
+ ]
+}

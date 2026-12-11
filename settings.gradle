@@ -1,0 +1,32 @@
+pluginManagement {
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        // 金标联盟 SharedView Kit（公开 Nexus，免鉴权）
+        maven {
+            url = uri('http://nexus.itgsa.com:5566/repository/sharedViewKit/')
+            allowInsecureProtocol = true
+            content { includeGroup('gsai.sdk') }
+        }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "XinLiuNotebook"
+include ':app'
+include ':moyun-ui'
+// 实况通知（NoticeFlow）对外 SDK：源码模块接入，宿主未安装 / 未授权时静默降级
+include ':noticeflow-sdk'

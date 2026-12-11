@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!-- 文档扫描：CameraX 拍照；系统相机 Intent 兜底不需要权限 -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- 专注计时 / 笔记编辑的本地通知兜底（Android 13+ 运行时申请） -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 文献阅读器轻震反馈 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false" />
+
+    <queries>
+        <package android:name="com.moyun.bridge" />
+        <package android:name="com.dlam.work" />
+        <package android:name="com.moyun.safety.pc" />
+        <package android:name="com.spark.noticeflow" />
+    </queries>
+<application
+        android:name=".XinLiuApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:description="@string/app_description"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.XinLiu">
+
+        <!-- AppShare / 外部应用可读的应用元数据：描述、更新日志、版本与 JSON 文件入口 -->
+        <meta-data android:name="appshare.short_description" android:value="@string/app_short_description" />
+        <meta-data android:name="appshare.description" android:value="@string/app_description" />
+        <meta-data android:name="appshare.changelog" android:value="@string/app_changelog" />
+        <meta-data android:name="appshare.changelog_items" android:resource="@array/app_changelog_items" />
+        <meta-data android:name="appshare.info" android:value="app_info.json" />
+        <meta-data android:name="appshare.changelog_file" android:value="changelog.json" />
+        <meta-data android:name="appshare.version_name" android:value="15.6.0" />
+        <meta-data android:name="appshare.version_code" android:value="320" />
+        <meta-data android:name="appshare.authority" android:value="${applicationId}.appshare" />
+
+        <!-- 通用/各家商店常见 APK 元数据键；读取端即使不认 ContentProvider 也能从 PackageManager 拿到 -->
+        <meta-data android:name="android:description" android:value="@string/app_description" />
+        <meta-data android:name="app_short_description" android:value="@string/app_short_description" />
+        <meta-data android:name="app_description" android:value="@string/app_description" />
+        <meta-data android:name="app_changelog" android:value="@string/app_changelog" />
+        <meta-data android:name="app_version_name" android:value="15.6.0" />
+        <meta-data android:name="app_version_code" android:value="320" />
+        <meta-data android:name="app_metadata_file" android:value="app_info.json" />
+        <meta-data android:name="appstore.description" android:value="@string/app_description" />
+        <meta-data android:name="appstore.changelog" android:value="@string/app_changelog" />
+        <meta-data android:name="com.tencent.appstore.description" android:value="@string/app_description" />
+        <meta-data android:name="com.tencent.appstore.changelog" android:value="@string/app_changelog" />
+        <meta-data android:name="com.huawei.appgallery.description" android:value="@string/app_description" />
+        <meta-data android:name="com.oppo.appstore.description" android:value="@string/app_description" />
+        <meta-data android:name="com.vivo.appstore.description" android:value="@string/app_description" />
+        <meta-data android:name="com.xiaomi.market.description" android:value="@string/app_description" />
+        <meta-data android:name="com.wandoujia.description" android:value="@string/app_description" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:description="@string/app_description"
+            android:theme="@style/Theme.XinLiu"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+            <provider
+            android:name=".share.AppShareProvider"
+            android:authorities="${applicationId}.appshare"
+            android:exported="true"
+            android:grantUriPermissions="true" />
+            <provider
+            android:name="com.moyun.engine.MoyunEngineInitProvider"
+            android:authorities="${applicationId}.moyun.engine.init"
+            android:exported="false"
+            android:multiprocess="true" />
+        <provider
+            android:name="com.moyun.bridge.MoYunBridgeInitProvider"
+            android:authorities="${applicationId}.moyun-bridge-init"
+            android:enabled="true"
+            android:exported="false"
+            android:initOrder="100" />
+</application>
+
+</manifest>

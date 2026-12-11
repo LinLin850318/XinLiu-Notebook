@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 笔记本封面 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,26 h32 a7,7 0 0 1 7,7 v42 a7,7 0 0 1 -7,7 h-32 a7,7 0 0 1 -7,-7 v-42 a7,7 0 0 1 7,-7 z" />
+    <!-- 书脊 -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M29,40 h8 v8 h-8 z" />
+    <!-- 文字行 -->
+    <path
+        android:strokeColor="#FF0080FF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:pathData="M42,45 h26" />
+    <path
+        android:strokeColor="#FF0080FF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:pathData="M42,56 h26" />
+    <path
+        android:strokeColor="#FF0080FF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:pathData="M42,67 h17" />
+    <!-- 书签 -->
+    <path
+        android:fillColor="#FF0080FF"
+        android:pathData="M58,26 h8 v18 l-4,-4.5 l-4,4.5 z" />
+</vector>

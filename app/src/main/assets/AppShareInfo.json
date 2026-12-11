@@ -1,0 +1,55 @@
+{
+  "schema": "appshare.app_info/1.0",
+  "detect": "moyun-app-info",
+  "package": "com.notebook.dlam",
+  "name": "XinLiu Notebook",
+  "name_zh": "心流手记",
+  "versionName": "15.6.0",
+  "versionCode": 320,
+  "category": "效率",
+  "summary": "本地文档、笔记、待办、专注与学术文献检索一体化应用。",
+  "description": "心流手记把本地文档、Markdown 笔记、待办、专注计时、扫描与墨韵文库的学术检索/收藏/阅读合并为同一应用与同一数据入口，编辑与阅读状态可上岛。",
+  "features": [
+    "文档、笔记、待办与专注",
+    "学术文献检索、收藏与 PDF 阅读",
+    "扫描导入与本地存储",
+    "统一主题、语言与应用内更新"
+  ],
+  "changelog": [
+    "墨韵文库源码、资源、Manifest 与依赖全部并入主工程，移除独立模块和独立 Activity",
+    "统一主 Activity、导航返回栈、主题、语言、日志、更新与应用初始化",
+    "文献收藏、搜索与阅读历史自动继承旧数据库并统一到 xinliu.db",
+    "「我的」合并文献库语言入口，移除重复的文库设置页"
+  ],
+  "screenshots": [],
+  "screenshots_status": "pending",
+  "developer": "墨云",
+  "language": "zh-CN",
+  "minSdk": 26,
+  "locale": {
+    "zh-CN": {
+      "name": "心流手记",
+      "summary": "本地文档、笔记、待办、专注与学术文献检索一体化应用。",
+      "description": "心流手记把本地文档、Markdown 笔记、待办、专注计时、扫描与墨韵文库的学术检索/收藏/阅读合并为同一应用与同一数据入口，编辑与阅读状态可上岛。"
+    }
+  },
+  "updated": "2026-11-29",
+  "shortDescription": "本地文档、笔记、待办、专注与学术文献检索阅读一体化，数据本地保存。",
+  "fullDescription": "心流手记把本地文档、Markdown 笔记、待办、专注计时、文档扫描与墨韵文库的学术检索、收藏、PDF 阅读合并为同一个应用。数据本地保存，支持统一主题、语言与应用内更新。",
+  "changelogItems": [
+    "墨韵文库源码、资源、Manifest 与依赖全部并入主工程，移除独立模块和独立 Activity",
+    "统一主 Activity、导航返回栈、主题、语言、日志、更新与应用初始化",
+    "文献收藏、搜索与阅读历史自动继承旧数据库并统一到 xinliu.db",
+    "「我的」合并文献库语言入口，移除重复的文库设置页"
+  ],
+  "keywords": [
+    "笔记",
+    "文档",
+    "待办",
+    "专注",
+    "文献检索",
+    "PDF阅读",
+    "学术",
+    "本地存储"
+  ]
+}
